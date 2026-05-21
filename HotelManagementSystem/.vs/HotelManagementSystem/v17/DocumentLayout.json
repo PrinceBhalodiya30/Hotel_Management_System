@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Adv.Net\\Project\\HotelManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\validators\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:validators\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\controllers\\staffapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:controllers\\staffapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\hotelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\hotelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\controllers\\bookingapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:controllers\\bookingapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\controllers\\roomtypeapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:controllers\\roomtypeapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\controllers\\customerapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:controllers\\customerapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\controllers\\roomapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:controllers\\roomapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|d:\\adv.net\\project\\hotelmanagementsystem\\controllers\\paymentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25E77677-F8F8-4547-87F6-197C5841F96C}|HotelManagementSystem.csproj|solutionrelative:controllers\\paymentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Validators\\Staff.cs",
+              "RelativeDocumentMoniker": "Validators\\Staff.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Validators\\Staff.cs",
+              "RelativeToolTip": "Validators\\Staff.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:19:16.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HotelContext.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\HotelContext.cs",
+              "RelativeDocumentMoniker": "Models\\HotelContext.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\HotelContext.cs",
+              "RelativeToolTip": "Models\\HotelContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T03:40:22.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Room.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Room.cs",
+              "RelativeToolTip": "Models\\Room.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T03:26:31.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoomType.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\RoomType.cs",
+              "RelativeDocumentMoniker": "Models\\RoomType.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\RoomType.cs",
+              "RelativeToolTip": "Models\\RoomType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T03:27:01.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingApiController.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\BookingApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookingApiController.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\BookingApiController.cs",
+              "RelativeToolTip": "Controllers\\BookingApiController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T19:15:16.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA0wAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T16:32:28.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T03:24:52.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "Models\\Staff.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Staff.cs",
+              "RelativeToolTip": "Models\\Staff.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T13:57:25.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-27T03:40:28.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T03:42:47.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoomTypeApiController.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\RoomTypeApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoomTypeApiController.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\RoomTypeApiController.cs",
+              "RelativeToolTip": "Controllers\\RoomTypeApiController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T19:13:38.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "Models\\Payment.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Models\\Payment.cs",
+              "RelativeToolTip": "Models\\Payment.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T03:25:37.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerApiController.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\CustomerApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerApiController.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\CustomerApiController.cs",
+              "RelativeToolTip": "Controllers\\CustomerApiController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAgwGAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T18:41:50.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoomApiController.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\RoomApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoomApiController.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\RoomApiController.cs",
+              "RelativeToolTip": "Controllers\\RoomApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T19:14:53.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaffApiController.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\StaffApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StaffApiController.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\StaffApiController.cs",
+              "RelativeToolTip": "Controllers\\StaffApiController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAnwDQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T19:15:58.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentApiController.cs",
+              "DocumentMoniker": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\PaymentApiController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentApiController.cs",
+              "ToolTip": "D:\\Adv.Net\\Project\\HotelManagementSystem\\Controllers\\PaymentApiController.cs",
+              "RelativeToolTip": "Controllers\\PaymentApiController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T19:16:17.677Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
